@@ -2,27 +2,17 @@
 
 How choosing a thickness ("Very fine" … "Very thick") flows through the code, from the toolbar button to the stroke written on the page.
 
-Based on commit `17211d9a19110ade86bd6ebeb971d08aa0a3ded6` (`master`, 2026-11-30). Line numbers are approximate and may drift; search for the function names. The diagrams are simplified views: the code is the source of truth.
-
 ## Diagrams
 
-PlantUML sources are in [`pen-thickness/`](pen-thickness/). Export them to PNG/SVG with `plantuml pen-thickness/*.puml`.
+PlantUML sources are in `pen-thickness/`.
 
 | Diagram | Source | What it shows |
 |---|---|---|
-| Context | [`01-context.puml`](pen-thickness/01-context.puml) | Xournal++ and what surrounds it: user, tablet, GTK3, file system |
-| Packages | [`02-packages.puml`](pen-thickness/02-packages.puml) | Packages involved and their dependencies |
-| Classes | [`03-classes.puml`](pen-thickness/03-classes.puml) | Classes that take part in the flow |
-| Activity | [`04-activity.puml`](pen-thickness/04-activity.puml) | Steps from the click to the drawn stroke |
-| Sequence | [`05-sequence.puml`](pen-thickness/05-sequence.puml) | Calls in order for one click plus one stroke |
-
-<img width="643" height="424" alt="image" src="https://github.com/user-attachments/assets/515f10d5-8f8b-48b1-a7ca-26694adf02e4" />
-<img width="643" height="518" alt="image" src="https://github.com/user-attachments/assets/e1c1144a-68d8-4a7d-962a-7438548b5529" />
-<img width="344" height="673" alt="image" src="https://github.com/user-attachments/assets/de504cf1-1c29-44fb-8575-5636248a0190" />
-<img width="643" height="389" alt="image" src="https://github.com/user-attachments/assets/f3b940d7-bf49-41a2-a63e-748371aa4a09" />
-<img width="643" height="651" alt="image" src="https://github.com/user-attachments/assets/c50c4ecc-8324-400c-a853-3103f779ca58" />
-
-![Sequence](pen-thickness/05-sequence.svg)
+| Context | `01-context.puml`| Xournal++ and what surrounds it: user, tablet, GTK3, file system |
+| Packages | `02-packages.puml` | Packages involved and their dependencies |
+| Classes | `03-classes.puml` | Classes that take part in the flow |
+| Activity | `04-activity.puml` | Steps from the click to the drawn stroke |
+| Sequence | `05-sequence.puml` | Calls in order for one click plus one stroke |
 
 ## Walkthrough
 
